@@ -23,5 +23,14 @@ Is repo ko is order me padho:
 14. `13-app-website-advanced.md` - tez, responsive, deploy
 15. `14-ai-basics.md` - AI kaise seekhta hai
 
+## High Level (Advance se upar)
+16. `15-system-design.md` - bada app kaise banta hai
+17. `16-algorithms.md` - tez tareeka, Big-O
+18. `17-performance.md` - app tez rakhna
+19. `18-cloud.md` - AWS/Firebase, bill bachana
+20. `19-devops.md` - CI/CD, Docker, monitoring
+21. `20-ai-advanced.md` - LLM, RAG, agent
+22. `21-security-advanced.md` - bade hamle aur bachaav
+
 ## Seekhne ka rule
 Padho, phir khud likho, phir chalao. Sirf padhne se coding nahi aati, haath chalane se aati hai. Roz ek file, uski practice pakki.
