@@ -1,0 +1,10 @@
+{"question": "Variable me value kaise rakhen?", "answer": "Naam = value likho, jaise umar = 19.", "topic": "basics"}
+{"question": "Python list ka example do", "answer": "phal = ['aam', 'kela'] ek list hai.", "topic": "python"}
+{"question": "Website ka design CSS se hota hai kya?", "answer": "Haan, CSS rang aur design deta hai.", "topic": "web"}
+{"question": "API se data kaise milta hai?", "answer": "App API ko request bhejta hai aur server data wapas deta hai.", "topic": "api"}
+{"question": "Database me data kahan rakha jata hai?", "answer": "Database me table ya collection me data rakha jata hai.", "topic": "database"}
+{"question": "Git push kya karta hai?", "answer": "Git push commit kiye code ko GitHub par bhejta hai.", "topic": "git"}
+{"question": "Program me bug aaye to kya karen?", "answer": "Error padho, line dekho, chhota test karke galti sudharo.", "topic": "debugging"}
+{"question": "API key GitHub par dal sakte hain kya?", "answer": "Nahi, API key secret hai, GitHub par kabhi mat dalo.", "topic": "security"}
+{"question": "Kotlin se Android app banta hai kya?", "answer": "Haan, Kotlin Android app ki main language hai.", "topic": "app"}
+{"question": "Test data kis kaam aata hai?", "answer": "Test data se model ki pariksha hoti hai.", "topic": "ai"}

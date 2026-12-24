@@ -1,0 +1,24 @@
+{"question": "Variable kya hota hai?", "answer": "Variable ek naam wala dabba hai jisme value rakhi jati hai, jaise umar = 19.", "topic": "basics"}
+{"question": "Python me variable kaise banate hain?", "answer": "Naam = value likho, jaise naam = 'Boss' ya umar = 19.", "topic": "python"}
+{"question": "Loop kya hota hai?", "answer": "Loop ek kaam ko baar-baar dohrata hai, jaise for i in range(5): print(i).", "topic": "basics"}
+{"question": "If else kab use hota hai?", "answer": "Jab shart ke hisaab se alag kaam karna ho, jaise umar >= 18 ho to vote do warna nahi.", "topic": "basics"}
+{"question": "Function kya hota hai?", "answer": "Function code ka naam wala hissa hai jo baar-baar bulaya ja sakta hai, jaise def jodo(a, b): return a + b.", "topic": "basics"}
+{"question": "List kya hoti hai Python me?", "answer": "List kai values ka order wala sangrah hai, jaise phal = ['aam', 'kela', 'seb'].", "topic": "python"}
+{"question": "Dictionary kya hoti hai?", "answer": "Dictionary key-value jodi rakhti hai, jaise {'naam': 'Boss', 'umar': 19}.", "topic": "python"}
+{"question": "HTML kis kaam aata hai?", "answer": "HTML website ka dhancha banata hai, jaise heading, paragraph aur button.", "topic": "web"}
+{"question": "CSS kis kaam aata hai?", "answer": "CSS website ko rang, size aur sundar design deta hai.", "topic": "web"}
+{"question": "JavaScript kis kaam aata hai?", "answer": "JavaScript website ko chalne wala banata hai, jaise button click par kuch hona.", "topic": "web"}
+{"question": "API kya hoti hai?", "answer": "API do program ke beech baat karne ka rasta hai, jaise app server se data mangta hai.", "topic": "api"}
+{"question": "Database kya hota hai?", "answer": "Database data ko surakshit rakhne ki jagah hai, jaise user ke naam aur number.", "topic": "database"}
+{"question": "SQL me data kaise nikalte hain?", "answer": "SELECT * FROM users; likhne se users table ka data milta hai.", "topic": "database"}
+{"question": "Git commit kya hota hai?", "answer": "Commit code ke badlav ko ek naam ke saath save karna hai.", "topic": "git"}
+{"question": "GitHub par code kaise bhejte hain?", "answer": "Pehle commit karo, phir git push se code GitHub par bhejo.", "topic": "git"}
+{"question": "Bug kya hota hai?", "answer": "Bug code ki galti hai jisse program galat chalta hai ya ruk jata hai.", "topic": "debugging"}
+{"question": "Error kaise padhte hain?", "answer": "Error ki aakhri line padho, usme galti aur line number milta hai.", "topic": "debugging"}
+{"question": "Password kaise surakshit rakhen?", "answer": "Password ko hash karke rakho, asli password kabhi code me mat likho.", "topic": "security"}
+{"question": "API key kahan rakhni chahiye?", "answer": "API key secret rakho, GitHub par kabhi mat dalo, environment variable me rakho.", "topic": "security"}
+{"question": "Android app kis language me banta hai?", "answer": "Android app aam taur par Kotlin ya Java me banta hai.", "topic": "app"}
+{"question": "Rust kis kaam ke liye achha hai?", "answer": "Rust tez aur surakshit program ke liye achha hai, jaise system tools.", "topic": "rust"}
+{"question": "AI training kya hoti hai?", "answer": "AI ko bahut sare example dikha kar pattern sikhana training hai.", "topic": "ai"}
+{"question": "Train data aur test data me kya fark hai?", "answer": "Train data se model seekhta hai, test data se pariksha hoti hai ki sahi seekha ya nahi.", "topic": "ai"}
+{"question": "Class aur object kya hota hai?", "answer": "Class naksha hai aur object us nakse se bani asli cheez hai.", "topic": "oop"}
