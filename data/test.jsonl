@@ -8,3 +8,17 @@
 {"question": "API key GitHub par dal sakte hain kya?", "answer": "Nahi, API key secret hai, GitHub par kabhi mat dalo.", "topic": "security"}
 {"question": "Kotlin se Android app banta hai kya?", "answer": "Haan, Kotlin Android app ki main language hai.", "topic": "app"}
 {"question": "Test data kis kaam aata hai?", "answer": "Test data se model ki pariksha hoti hai.", "topic": "ai"}
+{"question": "Python me 1 se 5 tak print karne ka code likho", "answer": "```python\nfor i in range(1, 6):\n    print(i)\n```", "topic": "python"}
+{"question": "List me item jodne ke liye Python me kya use hota hai?", "answer": "append() — jaise phal.append('seb') list ke aakhir me seb jod deta hai.", "topic": "python"}
+{"question": "POST request kab bhejte hain?", "answer": "Jab server ko naya data bhejna ho, jaise form submit ya naya account banana.", "topic": "api"}
+{"question": "Database me SELECT kya karta hai?", "answer": "Table se data nikal kar dikhata hai, jaise SELECT * FROM student;", "topic": "database"}
+{"question": "Git clone kya karta hai?", "answer": "GitHub ke repo ki copy apne computer/phone par utaar leta hai.", "topic": "git"}
+{"question": "NameError aaye to kya check karen?", "answer": "Variable ka naam sahi likha hai ya nahi aur use se pehle banaya hai ya nahi, ye check karo.", "topic": "debugging"}
+{"question": "OTP kisi ko bhejna chahiye kya?", "answer": "Nahi, OTP sirf apne liye hai. Jo OTP mange wo dhokha de raha hai.", "topic": "security"}
+{"question": "Kotlin me variable kaise banate hain?", "answer": "val naam = 'Bittu' (na badle) ya var umar = 19 (badle).", "topic": "app"}
+{"question": "Fine-tuning kya hoti hai?", "answer": "Taiyaar model ko apne chhote data par aur sikha kar apne kaam ke hisaab se banana.", "topic": "ai"}
+{"question": "Linux me pwd kya dikhata hai?", "answer": "Abhi kis folder me ho, uska poora rasta (path) dikhata hai.", "topic": "linux"}
+{"question": "Function return kya karta hai?", "answer": "Function ka jawab wapas bhejta hai jahan se bulaya gaya tha.", "topic": "basics"}
+{"question": "JavaScript me array kaise banate hain?", "answer": "const phal = ['aam', 'kela']; — [] ke andar item comma se alag rakho.", "topic": "javascript"}
+{"question": "Python me string jodne ka code likho", "answer": "```python\nnaam = 'Bittu'\nprint('Namaste ' + naam)\n```", "topic": "python"}
+{"question": "HTML me link kaise banate hain?", "answer": "<a href='https://example.com'>Yahan dabao</a> — href me pata likhte hain.", "topic": "web"}

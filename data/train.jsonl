@@ -22,3 +22,71 @@
 {"question": "AI training kya hoti hai?", "answer": "AI ko bahut sare example dikha kar pattern sikhana training hai.", "topic": "ai"}
 {"question": "Train data aur test data me kya fark hai?", "answer": "Train data se model seekhta hai, test data se pariksha hoti hai ki sahi seekha ya nahi.", "topic": "ai"}
 {"question": "Class aur object kya hota hai?", "answer": "Class naksha hai aur object us nakse se bani asli cheez hai.", "topic": "oop"}
+{"question": "Python me 1 se 10 tak number print karne ka poora program likho", "answer": "```python\nfor i in range(1, 11):\n    print(i)\n```\nrange(1,11) 1 se 10 tak deta hai, loop har number print karta hai.", "topic": "python"}
+{"question": "Python me do number jodne ka poora program likho", "answer": "```python\na = 20\nb = 10\nprint(a + b)  # 30\n```", "topic": "python"}
+{"question": "Python me even ya odd check karne ka program likho", "answer": "```python\nn = 7\nif n % 2 == 0:\n    print('even')\nelse:\n    print('odd')\n```\n% bacha hua deta hai; 0 bacha to even.", "topic": "python"}
+{"question": "Python me list ka sabse bada number nikalne ka program likho", "answer": "```python\nnums = [3, 9, 4, 15, 2]\nprint(max(nums))  # 15\n```", "topic": "python"}
+{"question": "Python me factorial nikalne ka program likho", "answer": "```python\ndef factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\nprint(factorial(5))  # 120\n```", "topic": "python"}
+{"question": "Python me string ulta karne ka program likho", "answer": "```python\ns = 'Boss'\nprint(s[::-1])  # ssoB\n```", "topic": "python"}
+{"question": "Python me dictionary ka example program likho", "answer": "```python\nstudent = {'naam': 'Bittu', 'umar': 19}\nprint(student['naam'])\nstudent['sheher'] = 'Sitamarhi'\nprint(student)\n```", "topic": "python"}
+{"question": "Python me file padhne ka program likho", "answer": "```python\nwith open('data.txt', encoding='utf-8') as f:\n    print(f.read())\n```\nwith block file khud band kar deta hai.", "topic": "python"}
+{"question": "Python me try except ka poora example do", "answer": "```python\ntry:\n    n = int('abc')\nexcept ValueError:\n    print('Number nahi hai')\n```\nGalti aane par program rukta nahi, except wala hissa chalta hai.", "topic": "python"}
+{"question": "Python me class ka poora example do", "answer": "```python\nclass Student:\n    def __init__(self, naam):\n        self.naam = naam\n    def bolo(self):\n        print('Mera naam', self.naam)\ns = Student('Bittu')\ns.bolo()\n```", "topic": "python"}
+{"question": "Python me list comprehension ka example do", "answer": "```python\nnums = [1, 2, 3, 4]\nsquares = [n * n for n in nums]\nprint(squares)  # [1, 4, 9, 16]\n```", "topic": "python"}
+{"question": "Python me JSON padhne ka program likho", "answer": "```python\nimport json\ndata = json.loads('{\"naam\": \"Bittu\"}')\nprint(data['naam'])\n```", "topic": "python"}
+{"question": "JavaScript me button click par message dikhane ka code likho", "answer": "```html\n<button id='btn'>Dabao</button>\n<script>\ndocument.getElementById('btn').onclick = () => alert('Namaste Boss');\n</script>\n```", "topic": "javascript"}
+{"question": "JavaScript me array ke number jodne ka program likho", "answer": "```javascript\nconst nums = [1, 2, 3, 4];\nconst total = nums.reduce((a, b) => a + b, 0);\nconsole.log(total); // 10\n```", "topic": "javascript"}
+{"question": "JavaScript me fetch se API data lane ka code likho", "answer": "```javascript\nconst res = await fetch('https://api.example.com/users');\nconst data = await res.json();\nconsole.log(data);\n```\nawait jawab ka intezaar karta hai.", "topic": "javascript"}
+{"question": "HTML me simple webpage ka poora code likho", "answer": "```html\n<!DOCTYPE html>\n<html><head><title>Meri Site</title></head>\n<body><h1>Namaste</h1><p>Ye pehla page hai.</p></body></html>\n```", "topic": "web"}
+{"question": "CSS se button sundar banane ka code likho", "answer": "```css\nbutton { background: green; color: white; padding: 10px 20px; border: none; border-radius: 8px; }\n```", "topic": "web"}
+{"question": "SQL me table banane aur data dalne ka code likho", "answer": "```sql\nCREATE TABLE student (id INTEGER PRIMARY KEY, naam TEXT);\nINSERT INTO student (naam) VALUES ('Bittu');\nSELECT * FROM student;\n```", "topic": "database"}
+{"question": "Git me naya commit push karne ke command likho", "answer": "```bash\ngit add .\ngit commit -m 'pehla commit'\ngit push\n```", "topic": "git"}
+{"question": "Termux me Python lagakar program chalane ke command likho", "answer": "```bash\npkg update\npkg install python\npython program.py\n```", "topic": "linux"}
+{"question": "Python me print('Namaste' par SyntaxError aaya, sahi code kya hai?", "answer": "Galat: `print('Namaste'` — band bracket gayab hai, isliye SyntaxError.\nSahi:\n```python\nprint('Namaste')\n```", "topic": "debugging"}
+{"question": "Python me umar = '19' + 1 par TypeError aaya, sahi kaise karen?", "answer": "Galat: string aur number jud nahi sakte, TypeError aata hai.\nSahi:\n```python\numar = int('19') + 1\nprint(umar)  # 20\n```", "topic": "debugging"}
+{"question": "Python me list[10] par IndexError aaya, sahi kaise karen?", "answer": "Galat: list me utne item nahi hain, IndexError aata hai.\nSahi: pehle len check karo.\n```python\nnums = [1, 2, 3]\nif len(nums) > 10:\n    print(nums[10])\nelse:\n    print('itna bada index nahi hai')\n```", "topic": "debugging"}
+{"question": "Python me if ke baad colon bhool gaya, error kya aayega aur sahi code?", "answer": "Galat: `if umar >= 18` — colon gayab, SyntaxError.\nSahi:\n```python\nif umar >= 18:\n    print('vote do')\n```", "topic": "debugging"}
+{"question": "Python me indentation galat hone par kya hota hai?", "answer": "Galat indentation par IndentationError aata hai. If/loop ke andar ki line 4 space aage rakho.\n```python\nfor i in range(3):\n    print(i)\n```", "topic": "debugging"}
+{"question": "JavaScript me const x = 5; x = 6 par error kyu aata hai?", "answer": "const ki value badli nahi ja sakti, TypeError aata hai. Badalna ho to let use karo:\n```javascript\nlet x = 5;\nx = 6;\n```", "topic": "debugging"}
+{"question": "Python me ZeroDivisionError kaise roken?", "answer": "0 se bhaag dene par ye error aata hai. Pehle check karo:\n```python\nb = 0\nprint(a / b if b != 0 else '0 se bhaag nahi hota')\n```", "topic": "debugging"}
+{"question": "API se 404 error aaye to kya matlab hai?", "answer": "404 matlab manga hua page/data server par nahi mila. URL aur id sahi hai ya nahi, pehle ye check karo.", "topic": "api"}
+{"question": "API se 401 error aaye to kya karen?", "answer": "401 matlab pehchan nahi hui — API key ya login token galat/gayab hai. Sahi key header me bhejo, key chat ya GitHub par mat dalo.", "topic": "api"}
+{"question": "Git push par rejected error aaye to kya karen?", "answer": "Pehle `git pull` karke dusro ka kaam lao, takraav (conflict) suljhao, phir `git push` karo. Force push bina soche mat karo.", "topic": "git"}
+{"question": "Python me tuple aur list me kya fark hai?", "answer": "List badli ja sakti hai (mutable), tuple nahi badla ja sakta. List [] se, tuple () se banta hai.", "topic": "python"}
+{"question": "Python me len() kya karta hai?", "answer": "len() list/string me kitne item/letter hain, ye gin kar deta hai. len('Boss') = 4.", "topic": "python"}
+{"question": "Python me import kyu karte hain?", "answer": "Dusri library ka taiyaar code use karne ke liye, jaise import json ya import math.", "topic": "python"}
+{"question": "JavaScript me let, const, var me kya fark hai?", "answer": "const badla nahi jata, let badla jata hai, var purana hai — naya code me const/let use karo.", "topic": "javascript"}
+{"question": "JavaScript me arrow function kaise likhte hain?", "answer": "const jodo = (a, b) => a + b; — chhota function likhne ka tarika hai.", "topic": "javascript"}
+{"question": "HTML me div kya hota hai?", "answer": "Div page ka ek dabba (section) hai jisme dusri cheezein rakhi jati hain, design CSS se hota hai.", "topic": "web"}
+{"question": "Responsive website kya hoti hai?", "answer": "Jo phone aur computer dono par sahi dikhe. CSS media query se chhoti screen ke liye design badla jata hai.", "topic": "web"}
+{"question": "Frontend aur backend me kya fark hai?", "answer": "Frontend wo jo user dekhta hai (page, button), backend server par chalta hai (data, login, hisaab).", "topic": "web"}
+{"question": "REST API kya hoti hai?", "answer": "App aur server ke beech baat karne ka tarika — GET data lena, POST data bhejna, jawab aksar JSON me aata hai.", "topic": "api"}
+{"question": "JSON kya hota hai?", "answer": "Data likhne ka format: {\"naam\": \"Bittu\", \"umar\": 19}. API me sabse zyada yahi chalta hai.", "topic": "api"}
+{"question": "SQL aur NoSQL me kya fark hai?", "answer": "SQL me table aur fix column hote hain (MySQL, SQLite), NoSQL me document/collection (Firebase, MongoDB).", "topic": "database"}
+{"question": "Primary key kya hoti hai?", "answer": "Har row ki alag pehchan wala column, jaise id. Do row ki primary key ek nahi ho sakti.", "topic": "database"}
+{"question": "Git branch kyu banate hain?", "answer": "Naya kaam alag jagah par karne ke liye, taaki main code kharab na ho. Kaam pura ho to merge karte hain.", "topic": "git"}
+{"question": "Password database me kaise rakhen?", "answer": "Asli password kabhi nahi — hash karke rakho (bcrypt jaise). Login par hash mila kar check karo.", "topic": "security"}
+{"question": "SQL injection kya hai aur kaise roken?", "answer": "User ke input se query todna. Rokne ke liye parameterized query use karo, input seedha query me mat jodo.", "topic": "security"}
+{"question": "XSS attack kya hota hai?", "answer": "Website par dusre ka script chala dena. User ka text page par dikhane se pehle escape/saaf karo.", "topic": "security"}
+{"question": "APK kya hota hai?", "answer": "Android app ki install file. Phone me APK tap karke app lagta hai.", "topic": "app"}
+{"question": "Machine learning kya hai?", "answer": "Computer ko data se pattern seekhne dena, bina har niyam haath se likhe. Zyada achha data = behtar seekh.", "topic": "ai"}
+{"question": "LLM kya hota hai?", "answer": "Large Language Model — bahut bade text data par train hua AI jo bhasha samajhta aur likhta hai, jaise ChatGPT.", "topic": "ai"}
+{"question": "LoRA fine-tuning kya hai?", "answer": "Poora model dobara train kiye bina chhote hisse (adapter) ko train karke model ko apne data ke hisaab se sikhana — sasta aur tez.", "topic": "ai"}
+{"question": "Train aur test data alag kyu rakhte hain?", "answer": "Test data pariksha hai — model ne dekha na ho tabhi asal number pata chalta hai. Dono me ek sawal ho to number jhootha badh jata hai.", "topic": "ai"}
+{"question": "Linux me ls, cd, mkdir kya karte hain?", "answer": "ls file dikhata hai, cd folder badalta hai, mkdir naya folder banata hai.", "topic": "linux"}
+{"question": "Termux me package kaise lagate hain?", "answer": "pkg install naam — jaise pkg install python ya pkg install git.", "topic": "linux"}
+{"question": "Shell script kya hoti hai?", "answer": "Command ki list wali file jo ek saath chal jati hai, jaise pehla-shell.sh. bash file.sh se chalao.", "topic": "linux"}
+{"question": "Variable ka naam kaise rakhen?", "answer": "Saaf naam rakho jo matlab bataye: umar, total_marks. x, y jaise naam bade code me uljhan karte hain.", "topic": "basics"}
+{"question": "Comment code me kyu likhte hain?", "answer": "Padhne wale ko samjhane ke liye ki code kyu hai. Computer comment ko chalata nahi.", "topic": "basics"}
+{"question": "Recursion kya hota hai?", "answer": "Function ka khud ko bulana, chhote hisse me tod kar. Rukne ki shart (base case) zaroor rakho warna rukega nahi.", "topic": "basics"}
+{"question": "Stack aur queue me kya fark hai?", "answer": "Stack me aakhri dala pehle nikalta hai (LIFO), queue me pehla dala pehle nikalta hai (FIFO) — jaise line.", "topic": "basics"}
+{"question": "Unit test kya hota hai?", "answer": "Code ke chhote hisse ko apne aap check karna ki sahi jawab de raha hai ya nahi, taaki badlav se purana kaam na toote.", "topic": "basics"}
+{"question": "Big-O kya batata hai?", "answer": "Data badhne par code kitna dheema hoga. O(n) seedha badhta hai, O(n^2) bahut tez dheema hota hai.", "topic": "basics"}
+{"question": "Cache kya hota hai?", "answer": "Baar-baar manga data paas rakh lena taaki tez mile, har baar server/database tak na jana pade.", "topic": "basics"}
+{"question": "Docker kya hai?", "answer": "App ko uski saari library ke saath ek dabbe (container) me band karna, taaki har computer par ek jaisa chale.", "topic": "basics"}
+{"question": "CI/CD kya hota hai?", "answer": "Code push hote hi apne aap test aur deploy ho jana — GitHub Actions iska example hai.", "topic": "basics"}
+{"question": "Python me prime number check karne ka program likho", "answer": "```python\ndef is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\nprint(is_prime(7))  # True\n```", "topic": "python"}
+{"question": "Python me sabse zyada aane wala shabd nikalne ka program likho", "answer": "```python\nfrom collections import Counter\nwords = 'aam kela aam seb aam'.split()\nprint(Counter(words).most_common(1))  # [('aam', 3)]\n```", "topic": "python"}
+{"question": "JavaScript me palindrom check karne ka program likho", "answer": "```javascript\nconst s = 'madam';\nconsole.log(s === s.split('').reverse().join('')); // true\n```", "topic": "javascript"}
+{"question": "Python me do list jodne ka program likho", "answer": "```python\na = [1, 2]\nb = [3, 4]\nprint(a + b)  # [1, 2, 3, 4]\n```", "topic": "python"}
+{"question": "Python me number ka table print karne ka program likho", "answer": "```python\nn = 5\nfor i in range(1, 11):\n    print(n, 'x', i, '=', n * i)\n```", "topic": "python"}
