@@ -128,3 +128,89 @@ Kali NetHunter, Kali Linux ka mobile version hai, jo security testing (penetrati
 - `rm -rf` jaise command bina samjhe kabhi mat chalao — sab delete ho sakta hai.
 - Internet se mili command copy-paste karne se pehle samjho wo karti kya hai.
 - Linux seekhna hai to roz 5 command practice karo, ek hafte me terminal aasan lagne lagega.
+
+## 9. Kaise use karein — step by step
+
+### A. Termux pehli baar chalana (phone par)
+
+1. F-Droid se Termux app lagao (Play Store wala purana hai).
+2. App kholo, kaali screen aayegi — yahi terminal hai.
+3. Pehle ye chalao:
+
+```bash
+pkg update && pkg upgrade
+```
+
+4. Python aur Git lagao:
+
+```bash
+pkg install python git nano
+```
+
+5. Check karo laga ya nahi:
+
+```bash
+python --version
+git --version
+```
+
+### B. Pehla program phone par chalana
+
+```bash
+mkdir practice
+cd practice
+nano hello.py
+```
+
+nano khulne par likho `print("Namaste Boss")`, phir Ctrl+O, Enter, Ctrl+X dabakar save karo. Phir chalao:
+
+```bash
+python hello.py
+```
+
+Output: `Namaste Boss`
+
+### C. Shell script use karna
+
+```bash
+nano mera.sh
+```
+
+Andar likho:
+
+```bash
+#!/bin/bash
+echo "Script chal gaya"
+date
+```
+
+Save karke chalao:
+
+```bash
+chmod +x mera.sh
+./mera.sh
+```
+
+### D. GitHub se ye repo phone par lana
+
+```bash
+pkg install git
+git clone https://github.com/goodbadjockr-design/Ai-traning-ad-robort-traning-repo.git
+cd Ai-traning-ad-robort-traning-repo
+ls
+bash examples/pehla-shell.sh
+```
+
+### E. Linux computer par use karna
+
+1. Ubuntu/Debian me Ctrl+Alt+T dabao — terminal khulega.
+2. Software lagana: `sudo apt update` phir `sudo apt install python3 git`.
+3. Baaki command upar wale hi chalte hain (`ls`, `cd`, `mkdir`...).
+
+### F. NetHunter use karna (legal tarika)
+
+1. Seekhne ke liye **rootless** version sahi hai — Termux ke andar Kali chalta hai, root nahi chahiye.
+2. Kali ka official rootless installer Kali ki website (kali.org) se milta hai; sirf wahi se lo, random link se nahi.
+3. Lagane ke baad `nethunter` command se Kali terminal khulta hai, andar `apt` se tools lagte hain.
+4. Tools sirf apne phone/lab ya permission wale system par chalao. Dusre ke Wi-Fi/account par chalana jurm hai.
+5. Pehle Linux command (section 1-3) pakke karo, phir hi NetHunter ki taraf jao.
