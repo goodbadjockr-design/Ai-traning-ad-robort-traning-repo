@@ -188,6 +188,122 @@ Saath me practice lab: TryHackMe (beginner ke liye best),
 HackTheBox, PortSwigger Web Security Academy — ye sab permission
 wale lab hain, yahan try karna legal hai.
 
+## Kaise perform karein — step by step
+
+Perform karna matlab seekhi hui cheez ko asal me chalakar dekhna.
+Har language ka perform karne ka tarika alag hai. Phone par Termux
+se hi sab shuru ho sakta hai, computer zaroori nahi.
+
+### Step 0 — Taiyaari (ek baar)
+
+Termux kholo aur zaroori cheezein lagao:
+
+```bash
+pkg update && pkg upgrade -y
+pkg install python nodejs clang sqlite curl -y
+python --version    # Python laga ya nahi, check karo
+node --version      # JavaScript chalane wala laga ya nahi
+```
+
+### Step 1 — Python perform karna
+
+1. File banao: `nano jaanch.py`
+2. Usme ye likho:
+
+```python
+def password_majboot(p):
+    return len(p) >= 12 and any(c.isdigit() for c in p) and any(c.isupper() for c in p)
+
+print(password_majboot("meraPass123456"))
+print(password_majboot("1234"))
+```
+
+3. Chalao: `python jaanch.py`
+4. Jawab aayega:
+
+```text
+True
+False
+```
+
+Matlab pehla password majboot, dusra kamzor. Yahi perform karna hai —
+likho, chalao, jawab samjho, phir badal kar dobara chalao.
+
+### Step 2 — Bash perform karna
+
+1. Script banao: `nano backup.sh`
+2. Usme likho:
+
+```bash
+#!/bin/bash
+echo "Aaj ki date: $(date +%F)"
+ls -la
+```
+
+3. Chalane ki permission do: `chmod +x backup.sh`
+4. Chalao: `./backup.sh`
+
+### Step 3 — JavaScript perform karna
+
+1. File banao: `nano test.js`
+2. Usme likho:
+
+```javascript
+let userKaNaam = "<b>Boss</b>";
+console.log("Text ki tarah dikhega:", userKaNaam);
+```
+
+3. Chalao: `node test.js`
+4. Website me yahi cheez `textContent` se dikhao, `innerHTML` se nahi —
+   upar wala surakshit tarika yaad rakho.
+
+### Step 4 — SQL perform karna
+
+1. Database kholo: `sqlite3 mera.db`
+2. Ek-ek karke chalao:
+
+```sql
+CREATE TABLE users (naam TEXT);
+INSERT INTO users VALUES ('Boss');
+SELECT * FROM users;
+.quit
+```
+
+3. Apne Python program me hamesha parameterized query (`?` wali)
+   use karo, upar diya sahi tarika.
+
+### Step 5 — C perform karna
+
+1. File banao: `nano pehla.c` — upar wala `strncpy` example dalo
+2. Compile karo: `clang pehla.c -o pehla`
+3. Chalao: `./pehla`
+4. Jawab: `Naam: Boss`
+
+### Step 6 — Networking perform karna
+
+Apne device se hi, sirf jaanch ke liye:
+
+```bash
+ping -c 3 example.com          # server jawab de raha hai?
+curl -I https://example.com    # status code dekho (200 = theek hai)
+```
+
+### Roz ka perform plan (30 minute)
+
+| Din | Kya perform karein |
+|---|---|
+| Somvaar | Bash — 5 naye command chalao |
+| Mangalvaar | Python — ek chhoti script likho aur chalao |
+| Budhvaar | Networking — ping/curl se header samjho |
+| Guruvaar | JavaScript — chhota page, textContent wala |
+| Shukravaar | SQL — table banao, data dalo/nikalo |
+| Shanivaar | TryHackMe ka ek free room |
+| Ravivaar | Hafte bhar ka dohrao, galtiyan note karo |
+
+**Perform karne ka golden rule:** Pehle apne device/lab par, phir
+jawab samjho, phir note likho ki kya seekha. Bina permission kisi
+dusre ke system par perform karna kabhi nahi.
+
 ## Kabhi nahi karna
 
 - Bina permission kisi ki website/app/account test karna
